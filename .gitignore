@@ -1,0 +1,32 @@
+# Environment & secrets
+.env
+.env.local
+*.key
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Runtime outputs & logs
+out/approved/*.json
+out/rejected/*.json
+out/errors/*.json
+out/cache/*.json
+out/run_summary.csv
+logs/*.jsonl
+
+# Keep folder structure
+!out/approved/.gitkeep
+!out/rejected/.gitkeep
+!out/errors/.gitkeep
+!out/cache/.gitkeep
+!logs/.gitkeep
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
